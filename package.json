@@ -1,0 +1,8 @@
+{
+  "name": "portable-youtube-live-automation",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "playwright": "^1.55.0"
+  }
+}

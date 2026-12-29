@@ -1,0 +1,15 @@
+{
+  "mode": "OBS",
+  "channelId": "",
+  "managedChannelName": "",
+  "gameTitle": "",
+  "studioLoadSeconds": 30,
+  "afterGameSeconds": 15,
+  "beforeStreamSeconds": 10,
+  "browserPath": "",
+  "obsWebSocketUrl": "ws://127.0.0.1:4457",
+  "obsWebSocketPassword": "",
+  "obsProfileName": "Untitled",
+  "obsSceneCollection": "Untitled",
+  "streamAppPath": "C:\\Program Files\\obs-studio\\bin\\64bit\\obs64.exe"
+}
